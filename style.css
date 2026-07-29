@@ -1,0 +1,15 @@
+body{
+    margin:0;
+    overflow:hidden;
+    background:black;
+}
+
+h1{
+    position:absolute;
+    width:100%;
+    text-align:center;
+    color:white;
+    font-family:Arial;
+    margin-top:20px;
+    z-index:100;
+}
