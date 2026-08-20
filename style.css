@@ -1,3 +1,8 @@
+/* ===================================================
+   THE OUR EARTH v2.0 FINAL
+   style.css
+=================================================== */
+
 *{
     margin:0;
     padding:0;
@@ -7,64 +12,541 @@
 html,body{
     width:100%;
     height:100%;
-    overflow:hidden;
+    overflow-x:hidden;
+    font-family:'Poppins',sans-serif;
     background:#000;
-    font-family:Arial, Helvetica, sans-serif;
+    color:white;
 }
 
-canvas{
+body{
+    background:
+        radial-gradient(circle at top,#10203f 0%,#000814 35%,#000000 100%);
+}
+
+/* 3D Canvas */
+
+#bg{
     position:fixed;
     top:0;
     left:0;
     width:100%;
     height:100%;
     display:block;
+    z-index:-5;
 }
+
+/* Stars */
+
+#stars{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(#cce8ff 1px,transparent 1px);
+
+    background-size:
+    90px 90px,
+    140px 140px;
+
+    opacity:.7;
+
+    animation:
+    starsMove 180s linear infinite;
+}
+
+@keyframes starsMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-700px);
+    }
+
+}
+
+/* Hero */
+
+.hero{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.hero h1{
+
+    font-size:clamp(45px,7vw,95px);
+
+    font-weight:800;
+
+    letter-spacing:4px;
+
+    text-shadow:
+
+    0 0 20px #55cfff,
+
+    0 0 50px #0a8cff;
+
+}
+
+.hero p{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+    color:#d9ecff;
+
+    max-width:700px;
+
+    line-height:1.7;
+
+}
+
+/* Button */
+
+#exploreBtn{
+
+    margin-top:35px;
+
+    padding:
+
+    18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:
+
+    linear-gradient(135deg,#00b7ff,#0066ff);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 0 30px rgba(0,162,255,.5);
+
+}
+
+#exploreBtn:hover{
+
+    transform:
+
+    translateY(-4px)
+    scale(1.05);
+
+    box-shadow:
+
+    0 0 55px rgba(0,183,255,.9);
+
+}
+
+/* Info */
+
+.info{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:100px 20px;
+
+}
+
+.card{
+
+    width:min(900px,95%);
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    backdrop-filter:
+
+    blur(18px);
+
+    border:
+
+    1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.45);
+
+}
+
+.card h2{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    line-height:2;
+
+    color:#ddeeff;
+
+    font-size:18px;
+
+}
+
+/* Footer */
+
+footer{
+
+    text-align:center;
+
+    padding:45px;
+
+    color:#9db8d8;
+
+    font-size:15px;
+
+}
+
+/* Loader */
 
 #loading{
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    text-align:center;
-    color:white;
-    z-index:10;
-    animation:fadeIn 2s ease;
+
+    position:fixed;
+
+    inset:0;
+
+    background:black;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:25px;
+
+    z-index:1000;
+
 }
 
-#loading h1{
-    font-size:3rem;
-    letter-spacing:3px;
-    text-shadow:0 0 20px cyan;
+.loader{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    border:
+
+    8px solid #17314f;
+
+    border-top:
+
+    8px solid #2fc7ff;
+
+    animation:
+
+    spin 1s linear infinite;
+
 }
 
-#loading p{
-    margin-top:15px;
-    font-size:1.2rem;
-    color:#cccccc;
-}
+@keyframes spin{
 
-@keyframes fadeIn{
     from{
-        opacity:0;
-        transform:translate(-50%,-45%);
+
+        transform:rotate(0deg);
+
     }
+
     to{
-        opacity:1;
-        transform:translate(-50%,-50%);
+
+        transform:rotate(360deg);
+
     }
+
+}
+
+#loading h2{
+
+    color:white;
+
+    letter-spacing:2px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.card h2{
+
+font-size:28px;
+
+}
+
+.card p{
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+#exploreBtn{
+
+padding:15px 32px;
+
+font-size:16px;
+
+}
+
+}
+ /* =========================================================
+   THE OUR EARTH
+   TIMELINE STYLES
+   ========================================================= */
+
+.timeline {
+    width: min(1100px, 92%);
+    margin: 80px auto;
+    padding: 20px 0;
+    position: relative;
+}
+
+.timeline-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.timeline-header h2 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin-bottom: 12px;
+}
+
+.timeline-header p {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+}
+
+.timeline-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.timeline-card {
+    position: relative;
+    padding: 28px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 22px;
+    background: rgba(20, 30, 50, 0.75);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(100, 200, 255, 0.5);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+.timeline-icon {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+.timeline-era {
+    color: #8ab4f8;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.timeline-card h3 {
+    color: white;
+    font-size: 1.7rem;
+    margin: 5px 0 12px;
+}
+
+.timeline-card p {
+    color: #dbeafe;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.explore-stage-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 11px 18px;
+    background: linear-gradient(135deg, #2196f3, #673ab7);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.explore-stage-btn:hover {
+    transform: scale(1.04);
+    filter: brightness(1.15);
+}
+
+.explore-stage-btn:active {
+    transform: scale(0.97);
+}
+
+/* Stage information popup */
+
+.stage-panel {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(7px);
+}
+
+.stage-panel.active {
+    display: flex;
+}
+
+.stage-content {
+    width: min(650px, 94%);
+    max-height: 85vh;
+    overflow-y: auto;
+
+    padding: 30px;
+    border-radius: 24px;
+
+    background: #111827;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 25px 80px rgba(0,0,0,0.6);
+
+    animation: stageOpen 0.3s ease;
+}
+
+@keyframes stageOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.stage-content h2 {
+    color: white;
+    margin-top: 0;
+}
+
+.stage-content p {
+    color: #dbeafe;
+    line-height: 1.7;
+}
+
+.close-stage {
+    float: right;
+
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.close-stage:hover {
+    background: rgba(255,255,255,0.2);
 }
 
 /* Mobile */
 
-@media(max-width:768px){
+@media (max-width: 600px) {
 
-#loading h1{
-    font-size:2rem;
-}
+    .timeline {
+        width: 94%;
+        margin-top: 50px;
+    }
 
-#loading p{
-    font-size:1rem;
-}
+    .timeline-card {
+        padding: 20px;
+        border-radius: 18px;
+    }
 
+    .timeline-card h3 {
+        font-size: 1.35rem;
+    }
+
+    .timeline-card p {
+        font-size: 0.95rem;
+    }
+
+    .explore-stage-btn {
+        width: 100%;
+    }
 }
