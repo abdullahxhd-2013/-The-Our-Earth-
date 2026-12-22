@@ -1,58 +1,57 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>
-        The Our Earth | A Journey Through Earth's History
-    </title>
+    <title>🌍 The Our Earth</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 
 <body>
 
-    <!-- =========================================================
-         THE OUR EARTH
-         MAIN CANVAS
-    ========================================================== -->
-
     <canvas id="bg"></canvas>
-
     <div id="stars"></div>
 
-
-    <!-- =========================================================
-         HERO SECTION
-    ========================================================== -->
-
-    <section class="hero" id="home">
+    <!-- HERO -->
+    <header class="hero">
 
         <div class="hero-content">
 
-            <div class="earth-symbol">
-                🌍
+            <div class="logo-title">
+                <span class="earth-emoji">🌍</span>
+                <h1>The Our Earth</h1>
             </div>
 
-            <h1>
-                THE OUR EARTH
-            </h1>
-
-            <p>
-                A Journey Through Earth's Amazing History
+            <p class="hero-subtitle">
+                A journey through the history of our amazing planet.
             </p>
 
-            <button id="exploreBtn">
-                🚀 Explore Earth
+            <button id="exploreBtn" class="main-btn">
+                Explore Earth
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="info-section">
+
+        <div class="section-card">
+
+            <h2>🌎 About Our Earth</h2>
+
+            <p>
+                Earth is a constantly changing planet with a history spanning
+                billions of years. From its formation to life, dinosaurs,
+                humans and modern civilization, every moment tells an amazing story.
+            </p>
+
+            <button id="aboutBtn" class="secondary-btn">
+                Discover Earth's Story
             </button>
 
         </div>
@@ -60,1498 +59,300 @@
     </section>
 
 
-    <!-- =========================================================
-         FEATURE CONTROLS
-    ========================================================== -->
+    <!-- TIMELINE -->
+    <section id="timeline" class="timeline-section">
 
-    <section class="controls-section">
+        <div class="section-heading">
 
-        <div class="controls-card">
-
-            <h2>
-                🌎 Earth Controls
-            </h2>
+            <h2>🌋 Earth's Timeline</h2>
 
             <p>
-                Explore the Earth and control your journey.
-            </p>
-
-
-            <div class="control-buttons">
-
-                <button id="zoomInBtn">
-                    🔍＋ Zoom In
-                </button>
-
-                <button id="zoomOutBtn">
-                    🔍－ Zoom Out
-                </button>
-
-            </div>
-
-
-            <div class="control-buttons">
-
-                <button id="timelineBtn">
-                    🕰️ Timeline
-                </button>
-
-                <button id="surpriseBtn">
-                    🎁 Surprise
-                </button>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         ABOUT EARTH
-    ========================================================== -->
-
-    <section
-        class="info"
-        id="about"
-    >
-
-        <div class="card">
-
-            <h2>
-                🌍 About Earth
-            </h2>
-
-            <p>
-                Earth formed about 4.54 billion years ago.
-                It is the only known planet that supports life.
-            </p>
-
-            <p>
-                Our journey begins from the birth of Earth
-                and continues through dinosaurs, ice ages,
-                ancient civilizations, and today's modern world.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         EARTH HISTORY TIMELINE
-    ========================================================== -->
-
-    <section
-        class="timeline-section"
-        id="timeline"
-    >
-
-        <div class="section-title">
-
-            <h2>
-                🕰️ Earth's Timeline
-            </h2>
-
-            <p>
-                Travel through the most important stages
-                of Earth's history.
+                Explore the major stages in Earth's incredible history.
             </p>
 
         </div>
 
 
-        <div class="timeline">
+        <div id="timelineGrid" class="timeline-grid">
 
 
-            <!-- =================================================
-                 STAGE 1 — BIRTH OF EARTH
-            ================================================== -->
+            <article class="timeline-card" data-stage="earth">
+                <div class="timeline-number">01</div>
+                <h3>🌍 Formation of Earth</h3>
+                <p>Earth forms from material surrounding the young Sun.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="earth"
-            >
-
-                <div class="timeline-icon">
-                    🌋
+                <div class="sub-stages">
+                    <button class="sub-stage">🌋 Early Earth</button>
+                    <button class="sub-stage">🔥 Molten Surface</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 4.54 Billion Years Ago
-                    </span>
-
-                    <h3>
-                        🌍 Birth of Earth
-                    </h3>
-
-                    <p>
-                        Earth formed from material surrounding
-                        the young Sun. The early planet was
-                        extremely hot and volcanic.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="earth"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌋 Early molten Earth
-                        </div>
-
-                        <div class="sub-stage">
-                            ☄️ Heavy asteroid bombardment
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Cooling surface
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 2 — MOON
-            ================================================== -->
+            <article class="timeline-card" data-stage="moon">
+                <div class="timeline-number">02</div>
+                <h3>🌙 Formation of the Moon</h3>
+                <p>A giant collision helps create Earth's Moon.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="moon"
-            >
-
-                <div class="timeline-icon">
-                    🌙
+                <div class="sub-stages">
+                    <button class="sub-stage">☄️ Giant Impact</button>
+                    <button class="sub-stage">🌙 Moon Forms</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        Early Earth
-                    </span>
-
-                    <h3>
-                        🌙 Formation of the Moon
-                    </h3>
-
-                    <p>
-                        A giant collision involving the young Earth
-                        is one leading explanation for the formation
-                        of our Moon.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="moon"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            💥 Giant impact
-                        </div>
-
-                        <div class="sub-stage">
-                            🌙 Moon-forming debris
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Early tidal effects
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 3 — EARLY LIFE
-            ================================================== -->
+            <article class="timeline-card" data-stage="life">
+                <div class="timeline-number">03</div>
+                <h3>🦠 First Life</h3>
+                <p>Tiny early forms of life appear in Earth's oceans.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="life"
-            >
-
-                <div class="timeline-icon">
-                    🦠
+                <div class="sub-stages">
+                    <button class="sub-stage">🧫 Early Cells</button>
+                    <button class="sub-stage">🌊 Ancient Oceans</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 3.5 Billion Years Ago
-                    </span>
-
-                    <h3>
-                        🦠 Early Life
-                    </h3>
-
-                    <p>
-                        Evidence of ancient microbial life appears
-                        very early in Earth's long biological history.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="life"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🦠 Ancient microbes
-                        </div>
-
-                        <div class="sub-stage">
-                            🪨 Stromatolite structures
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Life in ancient oceans
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 4 — GREAT OXYGENATION
-            ================================================== -->
+            <article class="timeline-card" data-stage="oxygen">
+                <div class="timeline-number">04</div>
+                <h3>💨 Oxygen Revolution</h3>
+                <p>Photosynthetic organisms begin changing Earth's atmosphere.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="oxygen"
-            >
-
-                <div class="timeline-icon">
-                    💨
+                <div class="sub-stages">
+                    <button class="sub-stage">🦠 Cyanobacteria</button>
+                    <button class="sub-stage">💨 Rising Oxygen</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 2.4 Billion Years Ago
-                    </span>
-
-                    <h3>
-                        💨 Great Oxygenation
-                    </h3>
-
-                    <p>
-                        Oxygen produced by photosynthetic organisms
-                        began transforming Earth's atmosphere.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="oxygen"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🦠 Cyanobacteria
-                        </div>
-
-                        <div class="sub-stage">
-                            💨 Rising oxygen
-                        </div>
-
-                        <div class="sub-stage">
-                            🌎 Changing atmosphere
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 5 — SNOWBALL EARTH
-            ================================================== -->
+            <article class="timeline-card" data-stage="snowball">
+                <div class="timeline-number">05</div>
+                <h3>❄️ Snowball Earth</h3>
+                <p>Earth experiences periods of extreme global glaciation.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="snowball"
-            >
-
-                <div class="timeline-icon">
-                    ❄️
+                <div class="sub-stages">
+                    <button class="sub-stage">🧊 Global Ice</button>
+                    <button class="sub-stage">🌋 Volcanic Activity</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 720–635 Million Years Ago
-                    </span>
-
-                    <h3>
-                        ❄️ Snowball Earth
-                    </h3>
-
-                    <p>
-                        Earth experienced major global glaciation
-                        episodes during the Neoproterozoic Era.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="snowball"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            ❄️ Expanding ice
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Frozen oceans
-                        </div>
-
-                        <div class="sub-stage">
-                            ☀️ Warming and recovery
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 6 — EDIACARAN LIFE
-            ================================================== -->
+            <article class="timeline-card" data-stage="ediacaran">
+                <div class="timeline-number">06</div>
+                <h3>🌊 Ediacaran Life</h3>
+                <p>Strange soft-bodied organisms live in ancient seas.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="ediacaran"
-            >
-
-                <div class="timeline-icon">
-                    🌿
+                <div class="sub-stages">
+                    <button class="sub-stage">🪼 Soft-bodied Life</button>
+                    <button class="sub-stage">🌊 Ancient Seas</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 635–538.8 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🌿 Ediacaran Life
-                    </h3>
-
-                    <p>
-                        Complex multicellular organisms diversified
-                        in Earth's oceans before the Cambrian.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="ediacaran"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌿 Ediacaran organisms
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Ancient shallow seas
-                        </div>
-
-                        <div class="sub-stage">
-                            🧬 Increasing complexity
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 7 — CAMBRIAN EXPLOSION
-            ================================================== -->
+            <article class="timeline-card" data-stage="cambrian">
+                <div class="timeline-number">07</div>
+                <h3>🦐 Cambrian Explosion</h3>
+                <p>Animal diversity increases dramatically in Earth's oceans.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="cambrian"
-            >
-
-                <div class="timeline-icon">
-                    🐚
+                <div class="sub-stages">
+                    <button class="sub-stage">🦐 Marine Animals</button>
+                    <button class="sub-stage">👁️ Complex Bodies</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 538.8 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🐚 Cambrian Explosion
-                    </h3>
-
-                    <p>
-                        Many major animal groups appeared and
-                        diversified during the Cambrian Period.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="cambrian"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🦐 Early Cambrian animals
-                        </div>
-
-                        <div class="sub-stage">
-                            🛡️ Trilobites
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 Cambrian oceans
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 8 — LIFE ON LAND
-            ================================================== -->
+            <article class="timeline-card" data-stage="landlife">
+                <div class="timeline-number">08</div>
+                <h3>🌿 Life Moves Onto Land</h3>
+                <p>Plants and animals begin establishing themselves on land.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="landlife"
-            >
-
-                <div class="timeline-icon">
-                    🌱
+                <div class="sub-stages">
+                    <button class="sub-stage">🌿 First Plants</button>
+                    <button class="sub-stage">🦂 Early Land Animals</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 470 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🌱 Life Moves Onto Land
-                    </h3>
-
-                    <p>
-                        Plants and other organisms gradually expanded
-                        into terrestrial environments.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="landlife"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌱 Early land plants
-                        </div>
-
-                        <div class="sub-stage">
-                            🍃 Expanding vegetation
-                        </div>
-
-                        <div class="sub-stage">
-                            🪲 Early terrestrial animals
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 9 — VERTEBRATES ON LAND
-            ================================================== -->
+            <article class="timeline-card" data-stage="vertebrates">
+                <div class="timeline-number">09</div>
+                <h3>🐟 Vertebrates</h3>
+                <p>Vertebrate animals diversify through Earth's oceans and land.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="vertebrates"
-            >
-
-                <div class="timeline-icon">
-                    🐟
+                <div class="sub-stages">
+                    <button class="sub-stage">🐟 Early Fish</button>
+                    <button class="sub-stage">🐸 Early Tetrapods</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 370 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🐟 Vertebrates Explore Land
-                    </h3>
-
-                    <p>
-                        Some vertebrates developed adaptations that
-                        helped their descendants live increasingly
-                        successful lives on land.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="vertebrates"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🐟 Lobe-finned fish
-                        </div>
-
-                        <div class="sub-stage">
-                            🦎 Early tetrapods
-                        </div>
-
-                        <div class="sub-stage">
-                            🌿 Expanding land habitats
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 10 — PERMIAN EXTINCTION
-            ================================================== -->
+            <article class="timeline-card" data-stage="permian">
+                <div class="timeline-number">10</div>
+                <h3>🌋 Permian World</h3>
+                <p>Large reptiles and other organisms dominate many ecosystems.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="permian"
-            >
-
-                <div class="timeline-icon">
-                    🌋
+                <div class="sub-stages">
+                    <button class="sub-stage">🦎 Reptiles</button>
+                    <button class="sub-stage">🌋 Ancient Continents</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 252 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🌋 Permian Mass Extinction
-                    </h3>
-
-                    <p>
-                        A devastating mass extinction reshaped life
-                        at the end of the Permian Period.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="permian"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌋 Major volcanic activity
-                        </div>
-
-                        <div class="sub-stage">
-                            🌎 Environmental change
-                        </div>
-
-                        <div class="sub-stage">
-                            🧬 Ecosystem recovery
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 11 — DINOSAURS
-            ================================================== -->
+            <article class="timeline-card" data-stage="dinosaurs">
+                <div class="timeline-number">11</div>
+                <h3>🦖 Dinosaurs</h3>
+                <p>Dinosaurs become one of the dominant groups on Earth.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="dinosaurs"
-            >
-
-                <div class="timeline-icon">
-                    🦖
+                <div class="sub-stages">
+                    <button class="sub-stage">🦖 Giant Dinosaurs</button>
+                    <button class="sub-stage">🦕 Herbivores</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 230 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🦖 Age of Dinosaurs
-                    </h3>
-
-                    <p>
-                        Dinosaurs appeared during the Triassic Period
-                        and later became dominant terrestrial animals
-                        in many ecosystems.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="dinosaurs"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🦖 Early dinosaurs
-                        </div>
-
-                        <div class="sub-stage">
-                            🌋 Triassic landscapes
-                        </div>
-
-                        <div class="sub-stage">
-                            🌿 Jurassic ecosystems
-                        </div>
-
-                        <div class="sub-stage">
-                            🦕 Cretaceous dinosaurs
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 12 — PANGAEA BREAKUP
-            ================================================== -->
+            <article class="timeline-card" data-stage="pangaea">
+                <div class="timeline-number">12</div>
+                <h3>🌎 Pangaea</h3>
+                <p>Earth's continents become joined into a giant landmass.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="pangaea"
-            >
-
-                <div class="timeline-icon">
-                    🌎
+                <div class="sub-stages">
+                    <button class="sub-stage">🗺️ Supercontinent</button>
+                    <button class="sub-stage">🌊 Ancient Oceans</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 200 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🌎 Pangaea Begins Breaking Apart
-                    </h3>
-
-                    <p>
-                        Major continental movements changed Earth's
-                        geography and eventually produced many of
-                        today's separate continents.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="pangaea"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌎 Continental rifting
-                        </div>
-
-                        <div class="sub-stage">
-                            🌊 New ocean basins
-                        </div>
-
-                        <div class="sub-stage">
-                            🧭 Moving continents
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 13 — FLOWERING PLANTS
-            ================================================== -->
+            <article class="timeline-card" data-stage="flowers">
+                <div class="timeline-number">13</div>
+                <h3>🌸 Flowering Plants</h3>
+                <p>Flowering plants spread and diversify across ecosystems.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="flowers"
-            >
-
-                <div class="timeline-icon">
-                    🌸
+                <div class="sub-stages">
+                    <button class="sub-stage">🌸 First Flowers</button>
+                    <button class="sub-stage">🐝 Pollinators</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 145 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🌸 Flowering Plants
-                    </h3>
-
-                    <p>
-                        Flowering plants diversified and eventually
-                        became an enormous part of terrestrial
-                        ecosystems.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="flowers"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌸 Early flowering plants
-                        </div>
-
-                        <div class="sub-stage">
-                            🐝 Plant-pollinator relationships
-                        </div>
-
-                        <div class="sub-stage">
-                            🌳 Expanding forests
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 14 — DINOSAUR EXTINCTION
-            ================================================== -->
+            <article class="timeline-card" data-stage="extinction">
+                <div class="timeline-number">14</div>
+                <h3>☄️ Mass Extinction</h3>
+                <p>A major impact contributes to a dramatic biological change.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="extinction"
-            >
-
-                <div class="timeline-icon">
-                    ☄️
+                <div class="sub-stages">
+                    <button class="sub-stage">☄️ Asteroid Impact</button>
+                    <button class="sub-stage">🌋 Environmental Change</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        66 Million Years Ago
-                    </span>
-
-                    <h3>
-                        ☄️ Dinosaur Extinction
-                    </h3>
-
-                    <p>
-                        A major extinction event ended the reign of
-                        non-avian dinosaurs and reshaped ecosystems.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="extinction"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            ☄️ Asteroid impact
-                        </div>
-
-                        <div class="sub-stage">
-                            🌎 Environmental disruption
-                        </div>
-
-                        <div class="sub-stage">
-                            🐦 Surviving bird dinosaurs
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 15 — AGE OF MAMMALS
-            ================================================== -->
+            <article class="timeline-card" data-stage="mammals">
+                <div class="timeline-number">15</div>
+                <h3>🐘 Mammal Expansion</h3>
+                <p>Mammals diversify into many different ecological roles.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="mammals"
-            >
-
-                <div class="timeline-icon">
-                    🐘
+                <div class="sub-stages">
+                    <button class="sub-stage">🐘 Large Mammals</button>
+                    <button class="sub-stage">🐒 Primates</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        After 66 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🐘 Age of Mammals
-                    </h3>
-
-                    <p>
-                        Mammals diversified into many different
-                        forms and occupied a wide range of habitats.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="mammals"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🐘 Large mammals
-                        </div>
-
-                        <div class="sub-stage">
-                            🐒 Primates
-                        </div>
-
-                        <div class="sub-stage">
-                            🐋 Marine mammals
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 16 — ICE AGE
-            ================================================== -->
+            <article class="timeline-card" data-stage="ice">
+                <div class="timeline-number">16</div>
+                <h3>🧊 Ice Ages</h3>
+                <p>Repeated periods of major glaciation shape Earth's landscapes.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="ice"
-            >
-
-                <div class="timeline-icon">
-                    🧊
+                <div class="sub-stages">
+                    <button class="sub-stage">🧊 Glaciers</button>
+                    <button class="sub-stage">🦣 Ice Age Animals</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 2.58 Million Years Ago
-                    </span>
-
-                    <h3>
-                        🧊 Ice Age World
-                    </h3>
-
-                    <p>
-                        The Quaternary Period brought repeated
-                        glacial and interglacial cycles.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="ice"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🧊 Growing ice sheets
-                        </div>
-
-                        <div class="sub-stage">
-                            🐘 Ice Age megafauna
-                        </div>
-
-                        <div class="sub-stage">
-                            🌡️ Warmer interglacial periods
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 17 — HOMO SAPIENS
-            ================================================== -->
+            <article class="timeline-card" data-stage="humans">
+                <div class="timeline-number">17</div>
+                <h3>🧑 Humans</h3>
+                <p>Humans emerge and begin changing their environment.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="humans"
-            >
-
-                <div class="timeline-icon">
-                    🧑
+                <div class="sub-stages">
+                    <button class="sub-stage">🪨 Stone Tools</button>
+                    <button class="sub-stage">🔥 Fire</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 300,000 Years Ago
-                    </span>
-
-                    <h3>
-                        🧑 Homo sapiens
-                    </h3>
-
-                    <p>
-                        Our species appeared in Africa and eventually
-                        spread across much of the planet.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="humans"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🧑 Early Homo sapiens
-                        </div>
-
-                        <div class="sub-stage">
-                            🔥 Fire and technology
-                        </div>
-
-                        <div class="sub-stage">
-                            🗺️ Global migration
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 18 — AGRICULTURE
-            ================================================== -->
+            <article class="timeline-card" data-stage="agriculture">
+                <div class="timeline-number">18</div>
+                <h3>🌾 Agriculture</h3>
+                <p>Humans begin farming and developing permanent settlements.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="agriculture"
-            >
-
-                <div class="timeline-icon">
-                    🌾
+                <div class="sub-stages">
+                    <button class="sub-stage">🌾 Farming</button>
+                    <button class="sub-stage">🏘️ Settlements</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        About 12,000 Years Ago
-                    </span>
-
-                    <h3>
-                        🌾 Agriculture
-                    </h3>
-
-                    <p>
-                        Farming became widespread in several regions,
-                        supporting increasingly settled communities.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="agriculture"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌾 Early farming
-                        </div>
-
-                        <div class="sub-stage">
-                            🏘️ Permanent settlements
-                        </div>
-
-                        <div class="sub-stage">
-                            🏛️ Growing civilizations
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 19 — ANCIENT CIVILIZATIONS
-            ================================================== -->
+            <article class="timeline-card" data-stage="civilization">
+                <div class="timeline-number">19</div>
+                <h3>🏛️ Civilization</h3>
+                <p>Cities, writing, technology and organized societies develop.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="civilization"
-            >
-
-                <div class="timeline-icon">
-                    🏛️
+                <div class="sub-stages">
+                    <button class="sub-stage">🏛️ Cities</button>
+                    <button class="sub-stage">✍️ Writing</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        Human History
-                    </span>
-
-                    <h3>
-                        🏛️ Ancient Civilizations
-                    </h3>
-
-                    <p>
-                        Human societies developed cities,
-                        agriculture, writing, science, trade,
-                        and complex civilizations.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="civilization"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            ✍️ Writing systems
-                        </div>
-
-                        <div class="sub-stage">
-                            🏛️ Cities and states
-                        </div>
-
-                        <div class="sub-stage">
-                            🔭 Early science
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
 
-            <!-- =================================================
-                 STAGE 20 — MODERN EARTH
-            ================================================== -->
+            <article class="timeline-card" data-stage="modern">
+                <div class="timeline-number">20</div>
+                <h3>🚀 Modern Earth</h3>
+                <p>Technology connects humanity across our planet and beyond.</p>
+                <button class="stageBtn">Explore Stage</button>
+                <button class="more-stages">More Stages ▾</button>
 
-            <article
-                class="timeline-card"
-                data-stage="modern"
-            >
-
-                <div class="timeline-icon">
-                    🌎
+                <div class="sub-stages">
+                    <button class="sub-stage">🛰️ Space Exploration</button>
+                    <button class="sub-stage">🤖 Modern Technology</button>
                 </div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-age">
-                        Present Day
-                    </span>
-
-                    <h3>
-                        🌎 Modern Earth
-                    </h3>
-
-                    <p>
-                        Today Earth is home to billions of people
-                        and an enormous variety of life.
-                    </p>
-
-
-                    <div class="stage-buttons">
-
-                        <button
-                            class="stage-btn"
-                            data-stage="modern"
-                        >
-                            Explore Stage
-                        </button>
-
-                        <button
-                            class="more-stages"
-                            type="button"
-                        >
-                            ＋ More Stages
-                        </button>
-
-                    </div>
-
-
-                    <div class="sub-stages">
-
-                        <div class="sub-stage">
-                            🌆 Modern cities
-                        </div>
-
-                        <div class="sub-stage">
-                            🚀 Space exploration
-                        </div>
-
-                        <div class="sub-stage">
-                            🌱 Protecting Earth's future
-                        </div>
-
-                    </div>
-
-                </div>
-
             </article>
 
         </div>
@@ -1559,228 +360,85 @@
     </section>
 
 
-    <!-- =========================================================
-         HISTORY STAGE DISPLAY
-    ========================================================== -->
+    <!-- SURPRISE -->
+    <section id="surprise" class="surprise-section">
 
-    <section
-        class="history-display"
-        id="historyDisplay"
-    >
+        <div class="surprise-card">
 
-        <div class="history-card">
+            <h2>🎲 Earth's Surprise</h2>
 
-            <div id="historyIcon">
+            <p id="surpriseText">
+                Click the button to reveal a random Earth fact.
+            </p>
+
+            <button id="surpriseFactBtn" class="main-btn">
+                Reveal Surprise
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FLOATING AUDIO CONTROLS -->
+    <div class="audio-controls">
+
+        <button id="audioPlayBtn" title="Play music">
+            ▶️
+        </button>
+
+        <button id="audioPauseBtn" title="Pause music">
+            ⏸️
+        </button>
+
+        <button id="audioMuteBtn" title="Mute / Unmute">
+            🔊
+        </button>
+
+    </div>
+
+
+    <!-- FLOATING NAVIGATION CONTROLS -->
+    <div class="site-controls">
+
+        <button id="zoomInBtn" title="Zoom in">
+            +
+        </button>
+
+        <button id="zoomOutBtn" title="Zoom out">
+            −
+        </button>
+
+        <button id="timelineBtn" title="Timeline">
+            🕒
+        </button>
+
+        <button id="surpriseNavBtn" title="Surprise">
+            🎲
+        </button>
+
+    </div>
+
+
+    <!-- HISTORY -->
+    <div id="historyDisplay" class="history-display">
+
+        <div class="history-box">
+
+            <button id="closeHistoryBtn" class="close-btn">
+                ✕
+            </button>
+
+            <div id="historyIcon" class="history-icon">
                 🌍
             </div>
 
             <h2 id="historyTitle">
-                Earth's Journey
-            </h2>
-
-            <p id="historyText">
-                Select a timeline stage to discover more.
-            </p>
-
-            <button id="closeHistoryBtn">
-                ✕ Close
-            </button>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         SURPRISE SECTION
-    ========================================================== -->
-
-    <section
-        class="surprise-section"
-        id="surprise"
-    >
-
-        <div class="surprise-card">
-
-            <div class="surprise-icon">
-                🎁
-            </div>
-
-            <h2>
-                Earth Surprise
-            </h2>
-
-            <p id="surpriseText">
-                Click the button to discover
-                a random Earth fact!
-            </p>
-
-            <button id="surpriseFactBtn">
-                ✨ Reveal Surprise
-            </button>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         EARTH FACTS
-    ========================================================== -->
-
-    <section class="facts-section">
-
-        <div class="section-title">
-
-            <h2>
-                🌎 Quick Earth Facts
-            </h2>
-
-        </div>
-
-
-        <div class="facts-grid">
-
-
-            <div class="fact-card">
-
-                <span>
-                    🌍
-                </span>
-
-                <h3>
-                    Age
-                </h3>
-
-                <p>
-                    About 4.54 billion years.
-                </p>
-
-            </div>
-
-
-            <div class="fact-card">
-
-                <span>
-                    🌙
-                </span>
-
-                <h3>
-                    Moon
-                </h3>
-
-                <p>
-                    Earth's natural satellite.
-                </p>
-
-            </div>
-
-
-            <div class="fact-card">
-
-                <span>
-                    💧
-                </span>
-
-                <h3>
-                    Water
-                </h3>
-
-                <p>
-                    Earth has abundant liquid water
-                    on its surface.
-                </p>
-
-            </div>
-
-
-            <div class="fact-card">
-
-                <span>
-                    🌱
-                </span>
-
-                <h3>
-                    Life
-                </h3>
-
-                <p>
-                    Earth supports a huge diversity
-                    of living organisms.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         AUDIO CONTROLS
-    ========================================================== -->
-
-    <section class="audio-section">
-
-        <div class="audio-card">
-
-            <h2>
-                🎵 Journey Audio
-            </h2>
-
-            <p>
-                Control the background sounds of
-                The Our Earth.
-            </p>
-
-
-            <div class="control-buttons">
-
-                <button id="audioPlayBtn">
-                    ▶️ Play
-                </button>
-
-                <button id="audioPauseBtn">
-                    ⏸️ Pause
-                </button>
-
-                <button id="audioMuteBtn">
-                    🔇 Mute
-                </button>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         STAGE INFORMATION PANEL
-         IMPORTANT:
-         This is INSIDE <body> and BEFORE the footer.
-    ========================================================== -->
-
-    <div
-        id="stagePanel"
-        class="stage-panel"
-    >
-
-        <div class="stage-content">
-
-            <button
-                id="closeStage"
-                class="close-stage"
-            >
-                ×
-            </button>
-
-            <h2 id="stageTitle">
                 Earth's History
             </h2>
 
-            <p id="stageText">
-                Select a stage to explore Earth's history.
+            <p id="historyText">
+                Explore Earth's story.
             </p>
 
         </div>
@@ -1788,29 +446,64 @@
     </div>
 
 
-    <!-- =========================================================
-         FOOTER
-    ========================================================== -->
+    <!-- STAGE PANEL -->
+    <div id="stagePanel" class="stage-panel">
 
-    <footer>
+        <div class="stage-panel-box">
 
-        <p>
-            Made with ❤️ using HTML, CSS and JavaScript
-        </p>
+            <button id="closeStage" class="close-btn">
+                ✕
+            </button>
 
-        <p>
-            🌍 The Our Earth
-        </p>
+            <h2 id="stageTitle">
+                Stage
+            </h2>
+
+            <p id="stageText">
+                Explore this stage of Earth's history.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-card">
+
+            <div class="footer-earth">
+                🌍
+            </div>
+
+            <p class="footer-title">
+                The Our Earth
+            </p>
+
+            <p class="footer-love">
+                Made with ❤️ using HTML, JavaScript, and CSS.
+            </p>
+
+            <p class="footer-small">
+                Exploring Earth's story, one stage at a time.
+            </p>
+
+        </div>
 
     </footer>
 
 
-    <!-- =========================================================
-         SCRIPT
-    ========================================================== -->
+    <!-- BACKGROUND MUSIC -->
+    <audio
+        id="backgroundMusic"
+        src="assets/audio/background.mp3"
+        loop
+        preload="auto">
+    </audio>
+
 
     <script src="script.js"></script>
 
 </body>
-
 </html>

@@ -1,552 +1,770 @@
-/* ===================================================
-   THE OUR EARTH v2.0 FINAL
-   style.css
-=================================================== */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html,body{
-    width:100%;
-    height:100%;
-    overflow-x:hidden;
-    font-family:'Poppins',sans-serif;
-    background:#000;
-    color:white;
+html {
+    scroll-behavior: smooth;
 }
 
-body{
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    overflow-x: hidden;
+
     background:
-        radial-gradient(circle at top,#10203f 0%,#000814 35%,#000000 100%);
+        radial-gradient(
+            circle at 50% 10%,
+            #193d70 0%,
+            #0c2146 25%,
+            #050e22 58%,
+            #020611 100%
+        );
 }
 
-/* 3D Canvas */
 
-#bg{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    display:block;
-    z-index:-5;
+/* ================= BACKGROUND ================= */
+
+#bg {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -5;
+    pointer-events: none;
 }
 
-/* Stars */
+#stars {
+    position: fixed;
+    inset: 0;
+    z-index: -4;
+    pointer-events: none;
 
-#stars{
-    position:fixed;
-    inset:0;
-    pointer-events:none;
     background-image:
-    radial-gradient(white 1px,transparent 1px),
-    radial-gradient(#cce8ff 1px,transparent 1px);
+        radial-gradient(circle, white 1px, transparent 1.5px),
+        radial-gradient(circle, #9ed8ff 1px, transparent 1.5px),
+        radial-gradient(circle, rgba(255,255,255,.6) 1px, transparent 1.5px);
 
     background-size:
-    90px 90px,
-    140px 140px;
+        120px 120px,
+        190px 190px,
+        280px 280px;
 
-    opacity:.7;
+    background-position:
+        20px 30px,
+        80px 120px,
+        150px 60px;
 
-    animation:
-    starsMove 180s linear infinite;
+    opacity: .72;
+
+    animation: starMove 40s linear infinite;
 }
 
-@keyframes starsMove{
-
-    from{
-        transform:translateY(0);
+@keyframes starMove {
+    from {
+        transform: translateY(0);
     }
 
-    to{
-        transform:translateY(-700px);
+    to {
+        transform: translateY(-150px);
     }
-
 }
 
-/* Hero */
 
-.hero{
+/* ================= HERO ================= */
 
-    width:100%;
-    min-height:100vh;
+.hero {
+    min-height: 100vh;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    flex-direction:column;
+    text-align: center;
+    padding: 30px;
 
-    text-align:center;
-
-    padding:20px;
-
-}
-
-.hero h1{
-
-    font-size:clamp(45px,7vw,95px);
-
-    font-weight:800;
-
-    letter-spacing:4px;
-
-    text-shadow:
-
-    0 0 20px #55cfff,
-
-    0 0 50px #0a8cff;
-
-}
-
-.hero p{
-
-    margin-top:20px;
-
-    font-size:22px;
-
-    color:#d9ecff;
-
-    max-width:700px;
-
-    line-height:1.7;
-
-}
-
-/* Button */
-
-#exploreBtn{
-
-    margin-top:35px;
-
-    padding:
-
-    18px 45px;
-
-    border:none;
-
-    border-radius:50px;
-
-    cursor:pointer;
-
-    background:
-
-    linear-gradient(135deg,#00b7ff,#0066ff);
-
-    color:white;
-
-    font-size:18px;
-
-    font-weight:700;
-
-    transition:.35s;
-
-    box-shadow:
-
-    0 0 30px rgba(0,162,255,.5);
-
-}
-
-#exploreBtn:hover{
-
-    transform:
-
-    translateY(-4px)
-    scale(1.05);
-
-    box-shadow:
-
-    0 0 55px rgba(0,183,255,.9);
-
-}
-
-/* Info */
-
-.info{
-
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-    padding:100px 20px;
-
-}
-
-.card{
-
-    width:min(900px,95%);
-
-    padding:40px;
-
-    border-radius:30px;
-
-    background:
-
-    rgba(255,255,255,.08);
-
-    backdrop-filter:
-
-    blur(18px);
-
-    border:
-
-    1px solid rgba(255,255,255,.15);
-
-    box-shadow:
-
-    0 15px 40px rgba(0,0,0,.45);
-
-}
-
-.card h2{
-
-    font-size:40px;
-
-    margin-bottom:20px;
-
-}
-
-.card p{
-
-    line-height:2;
-
-    color:#ddeeff;
-
-    font-size:18px;
-
-}
-
-/* Footer */
-
-footer{
-
-    text-align:center;
-
-    padding:45px;
-
-    color:#9db8d8;
-
-    font-size:15px;
-
-}
-
-/* Loader */
-
-#loading{
-
-    position:fixed;
-
-    inset:0;
-
-    background:black;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    flex-direction:column;
-
-    gap:25px;
-
-    z-index:1000;
-
-}
-
-.loader{
-
-    width:90px;
-
-    height:90px;
-
-    border-radius:50%;
-
-    border:
-
-    8px solid #17314f;
-
-    border-top:
-
-    8px solid #2fc7ff;
-
-    animation:
-
-    spin 1s linear infinite;
-
-}
-
-@keyframes spin{
-
-    from{
-
-        transform:rotate(0deg);
-
-    }
-
-    to{
-
-        transform:rotate(360deg);
-
-    }
-
-}
-
-#loading h2{
-
-    color:white;
-
-    letter-spacing:2px;
-
-}
-
-/* Responsive */
-
-@media(max-width:768px){
-
-.hero h1{
-
-font-size:52px;
-
-}
-
-.hero p{
-
-font-size:18px;
-
-}
-
-.card{
-
-padding:25px;
-
-}
-
-.card h2{
-
-font-size:28px;
-
-}
-
-.card p{
-
-font-size:16px;
-
-line-height:1.8;
-
-}
-
-#exploreBtn{
-
-padding:15px 32px;
-
-font-size:16px;
-
-}
-
-}
- /* =========================================================
-   THE OUR EARTH
-   TIMELINE STYLES
-   ========================================================= */
-
-.timeline {
-    width: min(1100px, 92%);
-    margin: 80px auto;
-    padding: 20px 0;
     position: relative;
 }
 
-.timeline-header {
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(50,160,255,.18),
+            transparent 70%
+        );
+
+    filter: blur(10px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.logo-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.earth-emoji {
+    font-size: clamp(48px, 8vw, 85px);
+
+    filter:
+        drop-shadow(
+            0 0 18px rgba(60,180,255,.7)
+        );
+}
+
+.logo-title h1 {
+    font-size: clamp(42px, 8vw, 90px);
+
+    font-weight: 800;
+
+    letter-spacing: -3px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #a7dcff 50%,
+            #4a9cff
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+.hero-subtitle {
+    max-width: 650px;
+
+    margin: 0 auto 35px;
+
+    color: #c4dafa;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+}
+
+
+/* ================= BUTTONS ================= */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.main-btn,
+.secondary-btn {
+    border: none;
+
+    padding: 14px 25px;
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    background:
+        linear-gradient(
+            135deg,
+            #218cff,
+            #145fc8
+        );
+
+    box-shadow:
+        0 8px 25px rgba(0,90,255,.28);
+
+    transition: .2s ease;
+}
+
+.main-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 32px rgba(0,120,255,.42);
+}
+
+
+/* ================= SECTIONS ================= */
+
+.info-section,
+.timeline-section,
+.surprise-section {
+    width: min(1150px,92%);
+
+    margin: auto;
+
+    padding: 90px 0;
+}
+
+.section-card,
+.surprise-card {
+    padding: 35px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20,55,105,.8),
+            rgba(5,18,43,.9)
+        );
+
+    border:
+        1px solid rgba(120,190,255,.18);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.35);
+
+    backdrop-filter: blur(12px);
+}
+
+.section-card h2,
+.surprise-card h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.section-card p,
+.surprise-card p {
+    color: #c5d8ee;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* ================= TIMELINE ================= */
+
+.section-heading {
     text-align: center;
     margin-bottom: 50px;
 }
 
-.timeline-header h2 {
-    font-size: clamp(2rem, 6vw, 3.5rem);
+.section-heading h2 {
+    font-size: clamp(32px,6vw,50px);
     margin-bottom: 12px;
 }
 
-.timeline-header p {
-    color: #cbd5e1;
-    font-size: 1.1rem;
+.section-heading p {
+    color: #a9c5e5;
 }
 
-.timeline-list {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
+.timeline-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap: 25px;
 }
 
 .timeline-card {
     position: relative;
+
     padding: 28px;
-    border: 1px solid rgba(255,255,255,0.15);
+
     border-radius: 22px;
-    background: rgba(20, 30, 50, 0.75);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(17,48,91,.8),
+            rgba(5,16,37,.94)
+        );
+
+    border:
+        1px solid rgba(108,180,255,.16);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.28);
+
+    transition: .25s ease;
 }
 
 .timeline-card:hover {
     transform: translateY(-5px);
-    border-color: rgba(100, 200, 255, 0.5);
-    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+
+    border-color:
+        rgba(70,170,255,.5);
+
+    box-shadow:
+        0 20px 50px rgba(0,100,255,.18);
 }
 
-.timeline-icon {
-    font-size: 2.5rem;
-    margin-bottom: 8px;
-}
+.timeline-number {
+    position: absolute;
 
-.timeline-era {
-    color: #8ab4f8;
-    font-size: 0.95rem;
-    margin-bottom: 8px;
+    right: 20px;
+    top: 18px;
+
+    color: #6daeff;
+
+    font-size: 13px;
+    font-weight: bold;
 }
 
 .timeline-card h3 {
-    color: white;
-    font-size: 1.7rem;
-    margin: 5px 0 12px;
+    font-size: 23px;
+    margin-bottom: 12px;
 }
 
 .timeline-card p {
-    color: #dbeafe;
-    line-height: 1.7;
-    margin-bottom: 18px;
+    color: #b8cce5;
+
+    line-height: 1.65;
+
+    margin-bottom: 20px;
 }
 
-.explore-stage-btn {
-    border: none;
-    border-radius: 12px;
-    padding: 11px 18px;
-    background: linear-gradient(135deg, #2196f3, #673ab7);
+.stageBtn {
+    padding: 10px 16px;
+
+    border-radius: 10px;
+
     color: white;
-    font-size: 1rem;
-    font-weight: bold;
-    cursor: pointer;
-    transition: transform 0.2s ease, filter 0.2s ease;
+
+    border:
+        1px solid rgba(95,180,255,.35);
+
+    background:
+        rgba(40,120,220,.18);
+
+    transition: .2s ease;
 }
 
-.explore-stage-btn:hover {
-    transform: scale(1.04);
-    filter: brightness(1.15);
+.stageBtn:hover {
+    background:
+        rgba(50,145,255,.35);
 }
 
-.explore-stage-btn:active {
-    transform: scale(0.97);
+
+/* ================= MORE STAGES ================= */
+
+.more-stages {
+    display: block;
+
+    margin-top: 15px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #78b9ff;
+
+    font-size: 14px;
 }
 
-/* Stage information popup */
+.more-stages:hover {
+    color: #b5dbff;
+}
 
-.stage-panel {
+.sub-stages {
+    display: none;
+
+    margin-top: 15px;
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid rgba(255,255,255,.08);
+}
+
+.sub-stages.active {
+    display: block;
+}
+
+.sub-stage {
+    display: block;
+
+    width: 100%;
+
+    padding: 9px 12px;
+
+    margin-bottom: 6px;
+
+    text-align: left;
+
+    border: none;
+
+    border-radius: 8px;
+
+    color: #c6dcf4;
+
+    background:
+        rgba(255,255,255,.035);
+}
+
+.sub-stage:hover {
+    background:
+        rgba(60,150,255,.15);
+}
+
+
+/* ================= FLOATING CONTROLS ================= */
+
+.audio-controls,
+.site-controls {
     position: fixed;
+
+    bottom: 20px;
+
+    display: flex;
+
+    gap: 8px;
+
+    z-index: 200;
+}
+
+.audio-controls {
+    left: 20px;
+}
+
+.site-controls {
+    right: 20px;
+}
+
+.audio-controls button,
+.site-controls button {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 12px;
+
+    border:
+        1px solid rgba(130,200,255,.25);
+
+    color: white;
+
+    background:
+        rgba(7,25,55,.88);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.3);
+
+    transition: .2s ease;
+}
+
+.audio-controls button:hover,
+.site-controls button:hover {
+    transform: translateY(-4px);
+
+    background:
+        rgba(25,80,150,.9);
+
+    border-color:
+        rgba(110,190,255,.5);
+}
+
+.site-controls button {
+    font-size: 20px;
+}
+
+
+/* ================= HISTORY ================= */
+
+.history-display {
+    position: fixed;
+
     inset: 0;
-    z-index: 9999;
 
     display: none;
+
     align-items: center;
     justify-content: center;
 
     padding: 20px;
-    background: rgba(0,0,0,0.75);
-    backdrop-filter: blur(7px);
+
+    background:
+        rgba(0,5,18,.75);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 300;
 }
 
-.stage-panel.active {
+.history-display.active {
     display: flex;
 }
 
-.stage-content {
-    width: min(650px, 94%);
-    max-height: 85vh;
-    overflow-y: auto;
+.history-box {
+    position: relative;
+
+    width: min(650px,100%);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #102e59,
+            #06152e
+        );
+
+    border:
+        1px solid rgba(100,180,255,.3);
+
+    box-shadow:
+        0 30px 90px rgba(0,0,0,.55);
+}
+
+.history-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.history-box h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.history-box p {
+    color: #c5d9ef;
+    line-height: 1.8;
+}
+
+
+/* ================= STAGE PANEL ================= */
+
+.stage-panel {
+    position: fixed;
+
+    right: 20px;
+    top: 50%;
+
+    width: min(400px,calc(100% - 40px));
+
+    transform:
+        translateY(-50%)
+        translateX(120%);
+
+    opacity: 0;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease;
+
+    z-index: 250;
+}
+
+.stage-panel.active {
+    transform:
+        translateY(-50%)
+        translateX(0);
+
+    opacity: 1;
+}
+
+.stage-panel-box {
+    position: relative;
 
     padding: 30px;
-    border-radius: 24px;
 
-    background: #111827;
-    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 22px;
 
-    box-shadow: 0 25px 80px rgba(0,0,0,0.6);
+    background:
+        linear-gradient(
+            145deg,
+            #113563,
+            #06152d
+        );
 
-    animation: stageOpen 0.3s ease;
+    border:
+        1px solid rgba(90,180,255,.25);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.5);
 }
 
-@keyframes stageOpen {
-    from {
-        opacity: 0;
-        transform: scale(0.9) translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-    }
+.stage-panel-box h2 {
+    margin-bottom: 15px;
 }
 
-.stage-content h2 {
-    color: white;
-    margin-top: 0;
-}
-
-.stage-content p {
-    color: #dbeafe;
+.stage-panel-box p {
+    color: #c4d8ed;
     line-height: 1.7;
 }
 
-.close-stage {
-    float: right;
+
+/* ================= CLOSE ================= */
+
+.close-btn {
+    position: absolute;
+
+    right: 15px;
+    top: 15px;
+
+    width: 38px;
+    height: 38px;
 
     border: none;
-    background: rgba(255,255,255,0.1);
-    color: white;
 
-    width: 40px;
-    height: 40px;
     border-radius: 50%;
 
-    font-size: 1.4rem;
-    cursor: pointer;
+    color: white;
+
+    background:
+        rgba(255,255,255,.08);
+
+    font-size: 18px;
 }
 
-.close-stage:hover {
-    background: rgba(255,255,255,0.2);
+.close-btn:hover {
+    background:
+        rgba(255,255,255,.16);
 }
 
-/* Mobile */
 
-@media (max-width: 600px) {
+/* ================= FOOTER ================= */
 
-    .timeline {
-        width: 94%;
-        margin-top: 50px;
+.site-footer {
+    width: 100%;
+
+    padding: 70px 20px 35px;
+}
+
+.footer-card {
+    width: min(700px,100%);
+
+    margin: auto;
+
+    padding: 28px;
+
+    text-align: center;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(18,48,90,.72),
+            rgba(4,15,34,.85)
+        );
+
+    border:
+        1px solid rgba(100,180,255,.15);
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.25);
+}
+
+.footer-earth {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.footer-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.footer-love {
+    color: #b8d4ef;
+    margin-bottom: 8px;
+}
+
+.footer-small {
+    color: #7898bb;
+    font-size: 13px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width:800px) {
+
+    .timeline-grid {
+        grid-template-columns: 1fr;
     }
 
-    .timeline-card {
-        padding: 20px;
-        border-radius: 18px;
+    .logo-title {
+        flex-direction: column;
+        gap: 5px;
     }
 
-    .timeline-card h3 {
-        font-size: 1.35rem;
+    .logo-title h1 {
+        letter-spacing: -2px;
     }
 
-    .timeline-card p {
-        font-size: 0.95rem;
+    .hero-subtitle {
+        font-size: 16px;
     }
 
-    .explore-stage-btn {
-        width: 100%;
+    .info-section,
+    .timeline-section,
+    .surprise-section {
+        padding: 65px 0;
+    }
+
+    .section-card,
+    .surprise-card {
+        padding: 25px;
+    }
+
+    .audio-controls {
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .site-controls {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .audio-controls button,
+    .site-controls button {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width:500px) {
+
+    .site-controls {
+        gap: 5px;
+    }
+
+    .audio-controls {
+        gap: 5px;
+    }
+
+    .audio-controls button,
+    .site-controls button {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .history-box {
+        padding: 30px 22px;
     }
 }
